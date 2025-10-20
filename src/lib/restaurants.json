@@ -1,0 +1,132 @@
+{
+  "restaurants": [
+    {
+      "id": "1",
+      "name": "The Sizzling Grill",
+      "slug": "the-sizzling-grill",
+      "cuisine": "American",
+      "rating": 4.7,
+      "deliveryTime": "30-40 min",
+      "imageId": "restaurant-the-sizzling-grill",
+      "menu": [
+        {
+          "id": "101",
+          "name": "Classic Burger",
+          "description": "A juicy 1/2 pound beef patty with cheddar cheese, lettuce, tomato, and our secret sauce.",
+          "price": 12.99,
+          "imageId": "dish-classic-burger"
+        },
+        {
+          "id": "102",
+          "name": "Ribeye Steak",
+          "description": "12oz prime ribeye, grilled to perfection, served with mashed potatoes and seasonal vegetables.",
+          "price": 28.50,
+          "imageId": "dish-ribeye-steak"
+        },
+        {
+          "id": "103",
+          "name": "Grilled Salmon",
+          "description": "Fresh Atlantic salmon with a lemon-dill sauce, served with quinoa and asparagus.",
+          "price": 22.00,
+          "imageId": "dish-grilled-salmon"
+        }
+      ]
+    },
+    {
+      "id": "2",
+      "name": "Pastabilities",
+      "slug": "pastabilities",
+      "cuisine": "Italian",
+      "rating": 4.9,
+      "deliveryTime": "25-35 min",
+      "imageId": "restaurant-pastabilities",
+      "menu": [
+        {
+          "id": "201",
+          "name": "Spaghetti Carbonara",
+          "description": "Classic carbonara with pancetta, pecorino cheese, and a creamy egg sauce.",
+          "price": 16.50,
+          "imageId": "dish-spaghetti-carbonara"
+        },
+        {
+          "id": "202",
+          "name": "Fettuccine Alfredo",
+          "description": "Creamy and rich parmesan sauce over perfectly cooked fettuccine pasta.",
+          "price": 15.00,
+          "imageId": "dish-fettuccine-alfredo"
+        },
+        {
+          "id": "203",
+          "name": "Margherita Pizza",
+          "description": "Simple and delicious with San Marzano tomatoes, fresh mozzarella, basil, and olive oil.",
+          "price": 14.00,
+          "imageId": "dish-margherita-pizza"
+        }
+      ]
+    },
+    {
+      "id": "3",
+      "name": "The Sushi Samurai",
+      "slug": "the-sushi-samurai",
+      "cuisine": "Japanese",
+      "rating": 4.6,
+      "deliveryTime": "40-50 min",
+      "imageId": "restaurant-the-sushi-samurai",
+      "menu": [
+        {
+          "id": "301",
+          "name": "Sushi Platter",
+          "description": "A chef's selection of 8 pieces of nigiri and a California roll.",
+          "price": 25.00,
+          "imageId": "dish-sushi-platter"
+        },
+        {
+          "id": "302",
+          "name": "Tonkotsu Ramen",
+          "description": "Rich and creamy pork broth with chashu pork, soft-boiled egg, and noodles.",
+          "price": 17.00,
+          "imageId": "dish-ramen-bowl"
+        },
+        {
+          "id": "303",
+          "name": "Chicken Teriyaki",
+          "description": "Grilled chicken glazed with sweet teriyaki sauce, served with rice and steamed broccoli.",
+          "price": 16.50,
+          "imageId": "dish-teriyaki-chicken"
+        }
+      ]
+    },
+    {
+      "id": "4",
+      "name": "Taco Town",
+      "slug": "taco-town",
+      "cuisine": "Mexican",
+      "rating": 4.4,
+      "deliveryTime": "20-30 min",
+      "imageId": "restaurant-taco-town",
+      "menu": [
+        {
+          "id": "401",
+          "name": "Carne Asada Tacos",
+          "description": "Three tacos with grilled steak, onions, and cilantro on corn tortillas.",
+          "price": 11.50,
+          "imageId": "dish-carne-asada-tacos"
+        },
+        {
+          "id": "402",
+          "name": "Burrito Bowl",
+          "description": "Your choice of protein with rice, beans, salsa, cheese, and sour cream.",
+          "price": 13.00,
+          "imageId": "dish-burrito-bowl"
+        },
+        {
+          "id": "403",
+          "name": "Cheesy Quesadillas",
+          "description": "A large flour tortilla filled with cheese and your choice of meat, grilled to perfection.",
+          "price": 10.00,
+          "imageId": "dish-quesadillas"
+        }
+      ]
+    }
+  ]
+}

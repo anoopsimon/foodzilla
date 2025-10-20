@@ -1,3 +1,99 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "restaurant-the-sizzling-grill",
+      "imageUrl": "https://images.unsplash.com/photo-1649553413086-50f78d330a3b?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw1fHxzdGVha2hvdXNlJTIwaW50ZXJpb3J8ZW58MHx8fHwxNzYwOTQ5NDg1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "steakhouse interior"
+    },
+    {
+      "id": "restaurant-pastabilities",
+      "imageUrl": "https://images.unsplash.com/photo-1668269378925-b928a41a9786?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8aXRhbGlhbiUyMHJlc3RhdXJhbnR8ZW58MHx8fHwxNzYwODU1MzA1fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "italian restaurant"
+    },
+    {
+      "id": "restaurant-the-sushi-samurai",
+      "imageUrl": "https://images.unsplash.com/photo-1725122194872-ace87e5a1a8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxzdXNoaSUyMHJlc3RhdXJhbnR8ZW58MHx8fHwxNzYwODk5MzQxfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sushi restaurant"
+    },
+    {
+      "id": "restaurant-taco-town",
+      "imageUrl": "https://images.unsplash.com/photo-1579932709647-3a151893f730?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxtZXhpY2FuJTIwY2FudGluYXxlbnwwfHx8fDE3NjA5NDk0ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "mexican cantina"
+    },
+    {
+      "id": "dish-ribeye-steak",
+      "imageUrl": "https://images.unsplash.com/photo-1657143378324-83c1609f32a8?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxncmlsbGVkJTIwc3RlYWt8ZW58MHx8fHwxNzYwODcxMTM5fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "grilled steak"
+    },
+    {
+      "id": "dish-grilled-salmon",
+      "imageUrl": "https://images.unsplash.com/photo-1676300185165-3f543c1fcb72?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw0fHxncmlsbGVkJTIwc2FsbW9ufGVufDB8fHx8MTc2MDk0OTQ4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "grilled salmon"
+    },
+    {
+      "id": "dish-classic-burger",
+      "imageUrl": "https://images.unsplash.com/photo-1619810816144-223f5b027aea?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxqdWljeSUyMGJ1cmdlcnxlbnwwfHx8fDE3NjA4ODcyMzB8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "juicy burger"
+    },
+    {
+      "id": "dish-spaghetti-carbonara",
+      "imageUrl": "https://images.unsplash.com/photo-1621996346565-e3dbc646d9a9?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8c3BhZ2hldHRpJTIwY2FyYm9uYXJhfGVufDB8fHx8MTc2MDk0MDIyNnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "spaghetti carbonara"
+    },
+    {
+      "id": "dish-fettuccine-alfredo",
+      "imageUrl": "https://images.unsplash.com/photo-1693609929945-b01ae4f2d602?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwzfHxmZXR0dWNjaW5lJTIwYWxmcmVkb3xlbnwwfHx8fDE3NjA5NDk0ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fettuccine alfredo"
+    },
+    {
+      "id": "dish-margherita-pizza",
+      "imageUrl": "https://images.unsplash.com/photo-1598023696416-0193a0bcd302?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxtYXJnaGVyaXRhJTIwcGl6emF8ZW58MHx8fHwxNzYwODUwNDM4fDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "margherita pizza"
+    },
+    {
+      "id": "dish-sushi-platter",
+      "imageUrl": "https://images.unsplash.com/photo-1663334038419-71e6f82e333f?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxzdXNoaSUyMHBsYXR0ZXJ8ZW58MHx8fHwxNzYwODcxMTkyfDA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "sushi platter"
+    },
+    {
+      "id": "dish-ramen-bowl",
+      "imageUrl": "https://images.unsplash.com/photo-1653697469316-955d5ebe5994?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8cmFtZW4lMjBib3dsfGVufDB8fHx8MTc2MDk0OTQ4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "ramen bowl"
+    },
+    {
+      "id": "dish-teriyaki-chicken",
+      "imageUrl": "https://images.unsplash.com/photo-1693831209981-6810e1522325?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8dGVyaXlha2klMjBjaGlja2VufGVufDB8fHx8MTc2MDk0OTQ4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "teriyaki chicken"
+    },
+    {
+      "id": "dish-carne-asada-tacos",
+      "imageUrl": "https://images.unsplash.com/photo-1665541620643-38a95ca78e6c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHxzdHJlZXQlMjB0YWNvc3xlbnwwfHx8fDE3NjA4ODE3MDR8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "street tacos"
+    },
+    {
+      "id": "dish-burrito-bowl",
+      "imageUrl": "https://images.unsplash.com/photo-1533606117812-0783e8e690f1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxidXJyaXRvJTIwYm93bHxlbnwwfHx8fDE3NjA5NDk0ODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "burrito bowl"
+    },
+    {
+      "id": "dish-quesadillas",
+      "imageUrl": "https://images.unsplash.com/photo-1651036398488-28b4f5d353cb?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxjaGVlc3klMjBxdWVzYWRpbGxhfGVufDB8fHx8MTc2MDk0OTQ4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "cheesy quesadilla"
+    },
+    {
+      "id": "trending-dish-1",
+      "imageUrl": "https://images.unsplash.com/photo-1689997122000-c94449288dd1?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxnb3VybWV0JTIwZGlzaHxlbnwwfHx8fDE3NjA4ODEzODV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "gourmet dish"
+    },
+    {
+      "id": "trending-dish-2",
+      "imageUrl": "https://images.unsplash.com/photo-1602627284160-60b6a907b707?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw2fHx0cmVuZHklMjBmb29kfGVufDB8fHx8MTc2MDk0OTQ4Nnww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "trendy food"
+    },
+    {
+      "id": "trending-dish-3",
+      "imageUrl": "https://images.unsplash.com/photo-1661607983541-90679668e62c?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHw4fHxmdXNpb24lMjBjdWlzaW5lfGVufDB8fHx8MTc2MDk0OTQ4NXww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "fusion cuisine"
+    }
+  ]
 }
